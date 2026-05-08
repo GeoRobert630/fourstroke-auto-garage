@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Four Stroke Auto Garage – Ettumanoor, Kerala</title>
+<meta name="description" content="Learn about Four Stroke Auto Garage – specialists in BMW, Mercedes-Benz, Audi, Volkswagen, Porsche and more. 10+ years of premium automotive expertise in Ettumanoor, Kerala.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fourstrokegarage.in/about.html">
+<meta property="og:title" content="About Us | Four Stroke Auto Garage">
+<meta property="og:description" content="Specialists in German engineering and premium automotive care in Ettumanoor, Kerala.">
+<meta property="og:url" content="https://fourstrokegarage.in/about.html">
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #F5B800;
+    --gold-light: #FFD04D;
+    --gold-dark: #C99500;
+    --black: #0A0A0A;
+    --dark: #111111;
+    --dark2: #1A1A1A;
+    --gray: #888;
+    --white: #F5F5F5;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Barlow', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 60px;
+    background: rgba(10,10,10,0.95);
+    border-bottom: 1px solid rgba(245,184,0,0.15);
+    backdrop-filter: blur(8px);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+    display: flex; align-items: center; gap: 10px;
+    text-decoration: none;
+  }
+  .nav-logo svg { width: 36px; height: 36px; }
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+  .nav-links a {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600; font-size: 0.85rem;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--white); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold); color: var(--black);
+    padding: 10px 24px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.85rem;
+    letter-spacing: 2px; text-transform: uppercase;
+    text-decoration: none; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--gold-light); }
+
+  /* HERO */
+  .about-hero {
+    min-height: 55vh;
+    display: flex; align-items: flex-end;
+    padding: 120px 60px 70px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(245,184,0,0.1);
+  }
+  .about-hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 50% 80% at 100% 50%, rgba(245,184,0,0.07) 0%, transparent 70%),
+      repeating-linear-gradient(
+        -45deg, transparent, transparent 60px,
+        rgba(245,184,0,0.012) 60px, rgba(245,184,0,0.012) 61px
+      );
+  }
+  .hero-line {
+    position: absolute;
+    left: 0; bottom: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold) 0%, transparent 60%);
+  }
+  .about-hero-content { position: relative; z-index: 2; }
+  .page-tag {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--gold);
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 20px;
+    animation: fadeUp 0.6s ease both;
+  }
+  .page-tag::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+  .about-hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(4rem, 9vw, 9rem);
+    line-height: 0.88; letter-spacing: 3px;
+    animation: fadeUp 0.6s 0.1s ease both;
+  }
+  .about-hero h1 em { color: var(--gold); font-style: normal; }
+  .hero-sub-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1rem; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--gray);
+    margin-top: 20px;
+    animation: fadeUp 0.6s 0.2s ease both;
+  }
+
+  /* MAIN CONTENT */
+  .about-main { padding: 90px 60px; }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 80px;
+    align-items: start;
+    margin-bottom: 90px;
+  }
+
+  .sticky-side { position: sticky; top: 110px; }
+
+  .big-label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    letter-spacing: 2px;
+    line-height: 0.95;
+    margin-bottom: 32px;
+  }
+  .big-label em { color: var(--gold); font-style: normal; display: block; }
+
+  .gold-line {
+    width: 48px; height: 2px;
+    background: var(--gold);
+    margin-bottom: 28px;
+  }
+
+  .side-stats {
+    display: flex; flex-direction: column; gap: 0;
+    border: 1px solid rgba(245,184,0,0.12);
+  }
+  .side-stat {
+    padding: 24px 28px;
+    border-bottom: 1px solid rgba(245,184,0,0.08);
+  }
+  .side-stat:last-child { border-bottom: none; }
+  .side-stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.8rem; color: var(--gold); line-height: 1;
+  }
+  .side-stat-label {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem; letter-spacing: 2px;
+    text-transform: uppercase; color: var(--gray);
+    margin-top: 4px;
+  }
+
+  /* STORY TEXT */
+  .story-block { margin-bottom: 48px; }
+
+  .story-block p {
+    font-size: 1.05rem;
+    color: #ccc;
+    line-height: 1.85;
+    margin-bottom: 24px;
+  }
+
+  .story-block p:first-child::first-letter {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    color: var(--gold);
+    float: left;
+    line-height: 0.75;
+    margin-right: 12px;
+    margin-top: 8px;
+  }
+
+  .highlight-quote {
+    border-left: 3px solid var(--gold);
+    padding: 20px 28px;
+    margin: 36px 0;
+    background: rgba(245,184,0,0.04);
+  }
+  .highlight-quote p {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--white);
+    line-height: 1.5;
+    margin: 0;
+  }
+  .highlight-quote p::first-letter { all: unset; }
+
+  /* BRANDS */
+  .brands-section {
+    background: var(--dark2);
+    padding: 80px 60px;
+    border-top: 1px solid rgba(245,184,0,0.1);
+    border-bottom: 1px solid rgba(245,184,0,0.1);
+  }
+
+  .section-tag {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 0.75rem; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--gold);
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 12px;
+  }
+  .section-tag::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    letter-spacing: 2px; line-height: 1;
+    margin-bottom: 48px;
+  }
+
+  .brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1px;
+    background: rgba(245,184,0,0.08);
+    border: 1px solid rgba(245,184,0,0.08);
+  }
+
+  .brand-card {
+    background: var(--dark);
+    padding: 36px 24px;
+    text-align: center;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .brand-card:hover { background: var(--dark2); }
+  .brand-card::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 2px; background: var(--gold);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .brand-card:hover::after { transform: scaleX(1); }
+
+  .brand-logo {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .brand-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.9rem;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--white);
+  }
+  .brand-origin {
+    font-size: 0.75rem; color: var(--gray);
+    margin-top: 4px;
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 1px;
+  }
+
+  /* VALUES */
+  .values-section { padding: 90px 60px; }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1px;
+    background: rgba(245,184,0,0.08);
+    border: 1px solid rgba(245,184,0,0.08);
+    margin-top: 48px;
+  }
+
+  .value-card {
+    background: var(--dark);
+    padding: 40px 32px;
+    position: relative;
+    transition: background 0.3s;
+  }
+  .value-card:hover { background: var(--dark2); }
+
+  .value-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem; color: rgba(245,184,0,0.06);
+    position: absolute; top: 24px; right: 28px;
+    line-height: 1;
+  }
+  .value-icon {
+    width: 48px; height: 48px;
+    background: rgba(245,184,0,0.1);
+    border: 1px solid rgba(245,184,0,0.2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+  .value-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem; letter-spacing: 1px;
+    color: var(--white); margin-bottom: 10px;
+  }
+  .value-card p { font-size: 0.9rem; color: var(--gray); line-height: 1.6; }
+
+  /* CTA */
+  .cta-section {
+    background: var(--dark2);
+    padding: 80px 60px;
+    text-align: center;
+    border-top: 1px solid rgba(245,184,0,0.1);
+  }
+  .cta-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+  }
+  .cta-section h2 em { color: var(--gold); font-style: normal; }
+  .cta-section p {
+    color: var(--gray); font-size: 1rem;
+    max-width: 500px; margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+  .cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--gold); color: var(--black);
+    padding: 14px 36px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.9rem;
+    letter-spacing: 2px; text-transform: uppercase;
+    text-decoration: none; transition: background 0.2s, transform 0.2s;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline {
+    border: 1px solid rgba(245,184,0,0.4); color: var(--gold);
+    padding: 14px 36px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 0.9rem;
+    letter-spacing: 2px; text-transform: uppercase;
+    text-decoration: none; transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-outline:hover { background: rgba(245,184,0,0.08); border-color: var(--gold); }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid rgba(245,184,0,0.12);
+    padding: 40px 60px;
+    display: flex; align-items: center;
+    justify-content: space-between; flex-wrap: wrap; gap: 20px;
+  }
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem; letter-spacing: 2px; color: var(--gold);
+  }
+  .footer-copy { font-size: 0.8rem; color: var(--gray); }
+  .footer-links { display: flex; gap: 24px; list-style: none; }
+  .footer-links a { font-size: 0.8rem; color: var(--gray); text-decoration: none; }
+  .footer-links a:hover { color: var(--gold); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .about-hero { padding: 100px 24px 56px; }
+    .about-hero h1 { font-size: clamp(3.5rem, 14vw, 6rem); }
+    .about-main { padding: 56px 24px; }
+    .brands-section, .values-section, .cta-section { padding: 56px 24px; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .sticky-side { position: static; }
+    .big-label { font-size: clamp(2.5rem, 10vw, 4rem); }
+    .side-stats { display: grid; grid-template-columns: 1fr 1fr; }
+    .side-stat { border-right: 1px solid rgba(245,184,0,0.08); border-bottom: 1px solid rgba(245,184,0,0.08); }
+    .brands-grid { grid-template-columns: repeat(2, 1fr); }
+    .values-grid { grid-template-columns: 1fr; }
+    .cta-btns { flex-direction: column; align-items: center; }
+    .cta-btns a { width: 100%; text-align: center; }
+    footer { padding: 28px 24px; flex-direction: column; align-items: flex-start; gap: 16px; }
+    .footer-links { flex-wrap: wrap; gap: 16px; }
+    .section-title { font-size: clamp(2rem, 8vw, 3rem); }
+    .nav-cta { padding: 8px 16px; font-size: 0.8rem; }
+  }
+
+  @media (max-width: 480px) {
+    .about-hero { padding: 90px 20px 48px; }
+    .side-stats { grid-template-columns: 1fr 1fr; }
+    .side-stat-num { font-size: 2.2rem; }
+    .brands-grid { grid-template-columns: repeat(2, 1fr); }
+    .brand-card { padding: 24px 16px; }
+    .story-block p { font-size: 0.97rem; }
+    .highlight-quote p { font-size: 1.1rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="18,2 33,10 33,26 18,34 3,26 3,10" fill="none" stroke="#F5B800" stroke-width="1.5"/>
+      <text x="18" y="23" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="14" fill="#F5B800">FS</text>
+    </svg>
+    FOUR STROKE
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <a href="tel:09605946555" class="nav-cta">📞 Call Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="about-hero-bg"></div>
+  <div class="hero-line"></div>
+  <div class="about-hero-content">
+    <div class="page-tag">Our Story</div>
+    <h1>ABOUT<br><em>FOUR STROKE</em></h1>
+    <div class="hero-sub-text">Ettumanoor, Kerala &nbsp;·&nbsp; Est. 10+ Years</div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<section class="about-main">
+  <div class="about-grid">
+
+    <!-- LEFT STICKY -->
+    <div class="sticky-side reveal">
+      <div class="big-label">WHO<br>WE<br><em>ARE</em></div>
+      <div class="gold-line"></div>
+      <div class="side-stats">
+        <div class="side-stat">
+          <div class="side-stat-num">10+</div>
+          <div class="side-stat-label">Years of Experience</div>
+        </div>
+        <div class="side-stat">
+          <div class="side-stat-num">1000+</div>
+          <div class="side-stat-label">Satisfied Clients</div>
+        </div>
+        <div class="side-stat">
+          <div class="side-stat-num">100%</div>
+          <div class="side-stat-label">Transparency Guaranteed</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT STORY -->
+    <div class="story-block reveal">
+      <p>At FOUR STROKE, we are passionate about delivering premium automotive care with a strong focus on German engineering and performance. Based in Ettumanoor, our garage combines advanced diagnostic technology, skilled workmanship, and years of industry expertise to provide reliable solutions for luxury and performance vehicles.</p>
+
+      <div class="highlight-quote">
+        <p>"Every vehicle that enters our workshop is handled with precision, transparency, and attention to detail."</p>
+      </div>
+
+      <p>We specialize in servicing BMW, Mercedes-Benz, Audi, Volkswagen, Porsche, and other premium brands, offering everything from routine maintenance and preventive care to complex mechanical and electrical repairs.</p>
+
+      <p>With over 10 years of experience and a growing base of satisfied clients, FOUR STROKE has built a reputation for quality service, technical excellence, and customer trust. Our mission is simple — to keep your vehicle performing at its highest standard while delivering a seamless and professional service experience.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section class="brands-section">
+  <div class="section-tag reveal">Brands We Specialise In</div>
+  <h2 class="section-title reveal">GERMAN ENGINEERING,<br><span style="color:var(--gold)">OUR PASSION</span></h2>
+  <div class="brands-grid">
+    <div class="brand-card reveal"><div class="brand-name">BMW</div></div>
+    <div class="brand-card reveal"><div class="brand-name">Mercedes-Benz</div></div>
+    <div class="brand-card reveal"><div class="brand-name">Audi</div></div>
+    <div class="brand-card reveal"><div class="brand-name">Volkswagen</div></div>
+    <div class="brand-card reveal"><div class="brand-name">Porsche</div></div>
+    <div class="brand-card reveal"><div class="brand-name">Skoda</div></div>
+    <div class="brand-card reveal"><div class="brand-name">MINI</div></div>
+    <div class="brand-card reveal"><div class="brand-name">&amp; More</div></div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values-section">
+  <div class="section-tag reveal">What Drives Us</div>
+  <h2 class="section-title reveal">OUR <span style="color:var(--gold)">VALUES</span></h2>
+  <div class="values-grid">
+    <div class="value-card reveal">
+      <div class="value-num">01</div>
+      <div class="value-icon">🎯</div>
+      <h3>Precision</h3>
+      <p>Every repair and service is executed with meticulous attention to detail — no shortcuts, no compromises.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-num">02</div>
+      <div class="value-icon">🔍</div>
+      <h3>Transparency</h3>
+      <p>Clear estimates before work begins. No hidden charges. You always know exactly what you're paying for.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-num">03</div>
+      <div class="value-icon">🏆</div>
+      <h3>Excellence</h3>
+      <p>We use the latest diagnostic tools and genuine parts to deliver results that meet manufacturer standards.</p>
+    </div>
+    <div class="value-card reveal">
+      <div class="value-num">04</div>
+      <div class="value-icon">🤝</div>
+      <h3>Trust</h3>
+      <p>Built over 10+ years with hundreds of satisfied clients across Kottayam district and beyond.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>READY TO <em>EXPERIENCE</em><br>THE DIFFERENCE?</h2>
+  <p>Book a service today and see why Four Stroke is Ettumanoor's trusted choice for premium vehicle care.</p>
+  <div class="cta-btns">
+    <a href="index.html#contact" class="btn-primary">Book a Service</a>
+    <a href="tel:09605946555" class="btn-outline">096059 46555</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Four Stroke Auto Garage</div>
+  <div class="footer-copy">© 2025 Four Stroke Auto Garage · Ettumanoor, Kerala</div>
+  <ul class="footer-links">
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
