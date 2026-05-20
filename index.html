@@ -656,17 +656,34 @@
     gap: 20px;
   }
 
-  .footer-logo {
+  .footer-brand {
     font-family: 'Bebas Neue', sans-serif;
     font-size: 1.4rem;
     letter-spacing: 2px;
     color: var(--gold);
   }
 
+  .footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
   .footer-copy {
     font-size: 0.8rem;
     color: var(--gray);
   }
+
+  .footer-credit {
+    font-size: 0.75rem;
+    color: var(--gray);
+  }
+
+  .footer-credit a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+  .footer-credit a:hover { color: var(--gold-light); }
 
   .footer-links {
     display: flex; gap: 24px; list-style: none;
@@ -984,8 +1001,11 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">Four Stroke Auto Garage</div>
-  <div class="footer-copy">© 2025 Four Stroke Auto Garage · Ettumanoor, Kerala</div><div class="footer-copy" style="margin-top:4px; font-size:0.75rem;">Designed by Horizon Graphics Systems</div>
+  <div class="footer-brand">Four Stroke Auto Garage</div>
+  <div class="footer-info">
+    <div class="footer-copy">© 2025 Four Stroke Auto Garage - Ettumanoor, Kerala</div>
+    <div class="footer-credit">Website by <a href="https://www.werbex.in" target="_blank" rel="noopener">Werbex</a></div>
+  </div>
   <ul class="footer-links">
     <li><a href="#services">Services</a></li>
     <li><a href="about.html">About</a></li>
